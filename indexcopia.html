@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mini Amazon Clone</title>
+  <link rel="stylesheet" href="stile.css">
+  <base href="/amezon/">
+</head>
+<body>
+  <header>
+    <h1>Mini Amazon Clone</h1>
+    <button id="darkModeBtn">Modo Oscuro</button>
+  </header>
+
+  <nav>
+    <ul>
+      <li>Inicio</li>
+      <li>Vender</li>
+      <li>Promociones</li>
+      <li>Comprar de nuevo</li>
+      <li>Tarjetas de regalo</li>
+      <li>Servicio al Cliente</li>
+    </ul>
+  </nav>
+
+  <section class="main-banner">
+    <h2>Hasta 25% en audífonos</h2>
+    <img src="Imagen de WhatsApp 2025-06-19 a las 15.37.58_0363e49d.jpg">
+  </section>
+
+  <section class="products">
+    <div class="product" onclick="mostrarDetalle('Funko Five Nights', '$299', 'https://m.media-amazon.com/images/I/71l49IcvPvL._AC_SL1500_.jpg')">
+      <p>Funko Five Nights</p>
+      <img src="chica.jpg" alt="Funko">
+    </div>
+
+    <div class="product" onclick="mostrarDetalle('Peluche de enderman', '$699', 'https://m.media-amazon.com/images/I/61Q0SBRRUUL._AC_SL1500_.jpg')">
+      <p>Peluche de enderman</p>
+      <img src="enderman.jpg" alt="Peluche de enderman">
+    </div>
+
+    <div class="product" onclick="mostrarDetalle('Termo Verde', '$199', 'https://m.media-amazon.com/images/I/61XkPHzYP8L._AC_SL1500_.jpg')">
+      <p>Termo Verde</p>
+      <img src="booom.jpg" alt="Termo">
+    </div>
+
+    <div class="product" onclick="mostrarDetalle('Bolsa de mujer', '$37,799', 'https://m.media-amazon.com/images/I/81yNjrQ9SQL._AC_SL1500_.jpg')">
+      <p>Bolsa de mujer</p>
+      <img src="bolsa.jpg" alt="Bolsa de mujer">
+    </div>
+  </section>
+
+  <section class="product-detail" id="productDetail">
+    <h3>Detalles del Producto</h3>
+    <p id="productName"></p>
+    <p id="productPrice"></p>
+    <img id="productImage" src="" alt="">
+  </section>
+
+  <footer>
+    <p>© 2025 Derechos reservados por Pablo.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
